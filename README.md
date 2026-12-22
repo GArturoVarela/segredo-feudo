@@ -2,6 +2,7 @@
 
 [![Jogar agora](https://img.shields.io/badge/jogar-online-8a4b1f)](https://garturovarela.github.io/segredo-feudo/)
 [![Licença: CC BY-NC 4.0](https://img.shields.io/badge/licen%C3%A7a-CC%20BY--NC%204.0-lightgrey)](https://creativecommons.org/licenses/by-nc/4.0/deed.pt-br)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25539482.svg)](https://doi.org/10.5281/zenodo.25539482)
 
 ![Um senhorio em pixel art, com o castelo de madeira sobre o morro, a igreja, o moinho e a aldeia](preview.png)
 
@@ -53,7 +54,7 @@ O jogo funciona em qualquer navegador atual, sem instalação e sem cadastro. Ta
 
 ## Como citar
 
-VARELA, Arturo. *O Segredo do Feudo*. Versão 1.0. 2026. Jogo educativo. Disponível em: https://garturovarela.github.io/segredo-feudo/.
+VARELA, Arturo. *O Segredo do Feudo*. Versão 1.0. 2026. Jogo educativo. Disponível em: https://garturovarela.github.io/segredo-feudo/. DOI: 10.5281/zenodo.25539482.
 
 ## Licença
 
