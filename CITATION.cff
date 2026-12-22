@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "Se usar este jogo em aulas, pesquisas ou publicações, cite-o como indicado abaixo."
+title: "O Segredo do Feudo"
+type: software
+version: "1.0"
+date-released: 2026-12-22
+authors:
+  - given-names: Arturo
+    family-names: Varela
+    affiliation: "Universidade do Estado de Minas Gerais (UEMG), Unidade Ubá"
+abstract: >-
+  Jogo educativo de História, em pixel art, ambientado num senhorio do norte
+  da França por volta do ano 1100. O jogador explora a aldeia, os campos, o
+  salão do castelo e uma cabana e reúne sete fontes para responder como
+  funcionava a vida num feudo e quem devia o quê a quem, abordando a relação
+  entre senhores e camponeses, o trabalho na terra, o moinho, a igreja, a
+  diferença entre servidão e escravidão e o papel das mulheres.
+keywords:
+  - ensino de História
+  - jogo educativo
+  - feudalismo
+  - Idade Média
+  - servidão
+  - Ensino Fundamental
+license: CC-BY-NC-4.0
+url: "https://garturovarela.github.io/segredo-feudo/"
+repository-code: "https://github.com/GArturoVarela/segredo-feudo"
