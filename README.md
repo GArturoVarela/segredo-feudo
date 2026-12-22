@@ -10,6 +10,9 @@ Jogo educativo de História, em pixel art, ambientado num senhorio do norte da F
 
 **Jogar:** <https://garturovarela.github.io/segredo-feudo/>
 
+> ### 🎮 Faço jogos sob encomenda
+> Entre em contato: **(28) 99920-2418**
+
 ## Missão
 
 > Como funcionava a vida num feudo, e quem devia o quê a quem?
@@ -44,7 +47,7 @@ O jogo funciona em qualquer navegador atual, sem instalação e sem cadastro. Ta
   - Pierre André Leclercq, "La Motte féodale d'Ochtezeele" (2014), sob licença [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.pt_BR).
 - As pessoas e o senhorio do jogo são fictícios. Os fatos históricos se baseiam em estudos sobre o feudalismo e em fontes da época; como os costumes variavam muito de lugar para lugar, o jogo não dá números fixos para as obrigações dos camponeses e diz onde os historiadores discutem.
 
-**Contato:** a.varela.2015@hotmail.com · Instagram [@arturo.varela06](https://www.instagram.com/arturo.varela06/)
+**Contato:** a.varela.2015@hotmail.com · Instagram [@arturo.varela06](https://www.instagram.com/arturo.varela06/) · Telefone (28) 99920-2418
 
 ## Outros jogos da série
 
